@@ -1,0 +1,25 @@
+theme: jekyll-theme-cayman
+title: Horizon Daily
+description: AI 编程闭环、自动化、开发实战与开源工具
+lang: zh-CN
+timezone: Asia/Shanghai
+baseurl: "/horizon-daily"
+url: "https://hnq2006422.github.io"
+
+# Build settings
+markdown: kramdown
+future: true # Allow future posts to be published
+plugins:
+  - jekyll-feed
+feed:
+  path: feed.xml
+exclude:
+  - ".github"
+  - "node_modules"
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "default"
